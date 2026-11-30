@@ -638,14 +638,6 @@ a {
   background: var(--color-surface-darker);
 }
 
-.footer__address {
-  margin-top: var(--space-md);
-  font-style: normal;
-  font-size: var(--text-sm);
-  line-height: 1.5;
-  text-wrap: balance;
-}
-
 .footer__credit {
   margin-top: var(--space-lg);
   padding-top: var(--space-md);
